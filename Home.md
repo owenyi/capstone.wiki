@@ -8,3 +8,6 @@
   * [[GET] 요가자세](https://github.com/owenyi/capstone/wiki/%5BGET%5D-요가자세)
   * [[GET] 요가자세상세](https://github.com/owenyi/capstone/wiki/%5BGET%5D-요가자세상세)
 
+* CALENDARS
+  * [[GET] 일정](https://github.com/owenyi/capstone/wiki/%5BGET%5D-요가자세)
+
