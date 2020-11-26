@@ -10,4 +10,4 @@
 
 * CALENDARS
   * [[GET] 일정](https://github.com/owenyi/capstone/wiki/%5BGET%5D-%EC%9D%BC%EC%A0%95)
-
+  * [[POST] 일정](https://github.com/owenyi/capstone/wiki/%5BPOST%5D-%EC%9D%BC%EC%A0%95)
