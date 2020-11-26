@@ -44,39 +44,39 @@ invalid ID(글자수 > 50, id = '' or 이메일X)
 invalid PW(글자수 > 16 or 글자수 < 8)
 ```
 {
-    "res_State": "pw_is_invalid_form",
-    "res_Msg": "올바른 비밀번호를 입력해주세요."
+    "res_state": "pw_is_invalid_form",
+    "res_msg": "올바른 비밀번호를 입력해주세요."
 }
 ```
 
 pw != pw2
 ```
 {
-    "res_State": "pw_do_not_match",
-    "res_Msg": "비밀번호가 일치하지 않습니다."
+    "res_state": "pw_do_not_match",
+    "res_msg": "비밀번호가 일치하지 않습니다."
 }
 ```
 
 invalid userName(글자수 > 10 or not userNamePattern(=/[가-힣]]/))
 ```
 {
-    "res_State": "userName_is_invalid_form",
-    "res_Msg": "올바른 이름을 입력해주세요."
+    "res_state": "userName_is_invalid_form",
+    "res_msg": "올바른 이름을 입력해주세요."
 }
 ```
 
 duplicate id
 ```
 {
-    "res_State": "email_is_already_used",
-    "res_Msg": "사용중인 이메일 입니다."
+    "res_state": "email_is_already_used",
+    "res_msg": "사용중인 이메일 입니다."
 }
 ```
 
-seccess
+success
 ```
 {
-    "res_State": "success",
-    "res_Msg": "회원가입을 축하드립니다."
+    "res_state": "success",
+    "res_msg": "회원가입을 축하드립니다."
 }
 ```
