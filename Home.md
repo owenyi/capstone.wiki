@@ -13,7 +13,7 @@
   * [[POST] 일정](https://github.com/owenyi/capstone/wiki/%5BPOST%5D-%EC%9D%BC%EC%A0%95)
 
 * DIETS
-  *
+  * [POST] 밥 (https://github.com/owenyi/capstone/wiki/%5BPOST%5D-%EB%B0%A5)
   *
   *
   *
