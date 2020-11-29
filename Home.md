@@ -15,5 +15,5 @@
 * DIETS
   * [[POST] 밥](https://github.com/owenyi/capstone/wiki/%5BPOST%5D-%EB%B0%A5)
   * [[POST] 국, 찌개](https://github.com/owenyi/capstone/wiki/%5BPOST%5D-%EA%B5%AD,%EC%B0%8C%EA%B0%9C)
-  *
-  *
+  * [[POST] 반찬1]
+  * [[POST] 반찬2]
