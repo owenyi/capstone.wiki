@@ -1,12 +1,14 @@
 **URL**
 
-/api/calendars/getCalendars
+/api/calendars/getCalendars?users_id=
 
 **RESPONSE**
 
 | key | type | description | remark |
 | --- | ---  | ----------- | ------ |
 |users_id|str|||
+
+users_id = chlrkdgml11@naver.com
 
 
 **RESPONSE BODY**
