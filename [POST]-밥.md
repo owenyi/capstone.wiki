@@ -8,6 +8,7 @@
 | key | type | description | remark |
 | --- | ---  | ----------- | ------ |
 |users_age|int|||
+|expectedDate|**str**|||
 |swipeRice|**arr**|||
 
 **REQUEST BODY**
@@ -15,6 +16,7 @@
 ```
 {
     "users_age" : 25,
+    "expectedDate" : "2021-09-06T00:00:00.000Z",
     "swipeRice" : []
 }
 ```
