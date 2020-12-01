@@ -15,9 +15,9 @@
 
 ```
 {
-    "users_age" : 25,
+    "users_age" : 22,
     "expectedDate" : "2021-09-06T00:00:00.000Z",
-    "swipeRice" : []
+    "swipeRice" : [] 
 }
 ```
 
@@ -39,22 +39,22 @@
     "res_msg": "밥 데이터를 가져왔습니다.",
     "res_data": {
         "Rice": {
-            "_id": "5fc1081525bbb45c7fb14483",
-            "dietName": "현미밥",
+            "_id": "5fc4ed521616fe14168eb278",
+            "dietName": "보리밥",
             "group": "밥",
             "classification": "쌀밥.잡곡밥류",
-            "serving": 230,
-            "kcal": 396,
-            "protein": 7.1,
-            "calcium": 11.41,
-            "ferrum": 0.49,
-            "phosphorus": 130.53,
-            "zinc": 1.99,
-            "selenium": 3.12,
-            "vitamin_B1": 0.17,
-            "vitamin_B2": 0.03,
-            "folate": 40.47,
-            "vitamin__C": 1.85
+            "serving": 200,
+            "kcal": 321,
+            "protein": 5.8,
+            "calcium": 30.02,
+            "ferrum": 0.28,
+            "phosphorus": 84.8,
+            "zinc": 0.46,
+            "selenium": 1.52,
+            "vitamin_B1": 0.07,
+            "vitamin_B2": 0.01,
+            "folate": 9.96,
+            "vitamin__C": 0.04
         }
     }
 }
