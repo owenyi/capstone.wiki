@@ -8,6 +8,7 @@
 | key | type | description | remark |
 | --- | ---  | ----------- | ------ |
 |users_age|int|||
+|expectedDate|**str**|||
 |riceDietName|**str**|||
 |soupDietName|**str**|||
 |swipeSide|**arr**|||
@@ -17,6 +18,7 @@
 ```
 {
     "users_age" : 25,
+    "expectedDate" : "2021-09-06T00:00:00.000Z",
     "riceDietName" : "팥밥",
     "soupDietName" : "대구 매운탕",
     "swipeSide" : []
