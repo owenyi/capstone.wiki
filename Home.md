@@ -3,6 +3,7 @@
 * USERS
   * [[POST] 회원가입](https://github.com/owenyi/capstone/wiki/%5BPOST%5D-회원가입)
   * [[POST] 로그인](https://github.com/owenyi/capstone/wiki/%5BPOST%5D-로그인)
+  * [[POST] 출산예정일수정](https://github.com/owenyi/capstone/wiki/%5BPOST%5D-출산예정일수정)
 
 * YOGAS
   * [[GET] 요가자세](https://github.com/owenyi/capstone/wiki/%5BGET%5D-요가자세)
