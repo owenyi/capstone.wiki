@@ -6,8 +6,8 @@
   * [[POST] 출산예정일수정](https://github.com/owenyi/capstone/wiki/%5BPOST%5D-출산예정일수정)
 
 * YOGAS
+  * [[GET] 요가목록](https://github.com/owenyi/capstone/wiki/%5BGET%5D-요가목록)
   * [[GET] 요가자세](https://github.com/owenyi/capstone/wiki/%5BGET%5D-요가자세)
-  * [[GET] 요가자세상세](https://github.com/owenyi/capstone/wiki/%5BGET%5D-요가자세상세)
 
 * CALENDARS
   * [[GET] 일정](https://github.com/owenyi/capstone/wiki/%5BGET%5D-%EC%9D%BC%EC%A0%95)
