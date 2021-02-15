@@ -13,7 +13,7 @@
 
 ```
 {
-    "res_state": "success_get_yoga_list",
+    "res_state": "success",
     "res_msg": "요가 목록을 성공적으로 가져왔습니다.",
     "res_data": [
         {
