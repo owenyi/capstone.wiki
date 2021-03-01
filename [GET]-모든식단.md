@@ -6,22 +6,26 @@
 
 | key | type | description | remark |
 | --- | ---  | ----------- | ------ |
-|idx|Double|||
-|dietName|String|||
+|||||
+|||||
 
 **RESPONSE BODY**
 
 ```
 {
     "res_state": "success",
-    "res_msg": "일정을 가져왔습니다.",
+    "res_msg": "모든 식단을 가져왔습니다.",
     "res_data": [
         {
-            "_id": "5fbfa9d8fc4d7fa47df24870",
-            "users_id": "chlrkdgml11@naver.com",
-            "date": "2021-06-18T00:00:00.000Z",
-            "content": "병원가기"
-        }
-    ]
+            "_id": "5fea37f65693af76a2ae74c9",
+            "idx": 137,
+            "dietName": "오곡밥"
+        },
+        {
+            "_id": "5fea37f65693af76a2ae74ca",
+            "idx": 6972,
+            "dietName": "검정콩밥"
+        },
+        ...
 }
 ```
