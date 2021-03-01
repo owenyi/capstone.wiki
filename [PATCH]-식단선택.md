@@ -15,7 +15,7 @@ api/diets/patchSelectedDietsRatings
 ```
 {
     "users_idx" : 1,
-    "diets_idx" : 1
+    "diets_idx" : 4
 }
 ```
 
@@ -27,7 +27,7 @@ api/diets/patchSelectedDietsRatings
 ``````
 {
     "res_state": "success",
-    "res_msg": "일정을 등록하였습니다."
+    "res_msg": "식단을 선택했습니다.!"
 }
 
 ``````
