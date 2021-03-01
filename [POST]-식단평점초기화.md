@@ -13,8 +13,7 @@ api/diets/postDietsRatingsInit
 
 ```
 {
-    "users_idx" : 1,
-    "diets_idx" : 1
+    "users_idx" : 4
 }
 ```
 
@@ -26,7 +25,7 @@ api/diets/postDietsRatingsInit
 ``````
 {
     "res_state": "success",
-    "res_msg": "일정을 등록하였습니다."
+    "res_msg": "평점을 초기화했습니다."
 }
 
 ``````
