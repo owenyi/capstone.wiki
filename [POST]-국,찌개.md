@@ -18,7 +18,7 @@
 {
     "users_age" : 25,
     "expectedDate" : "2021-09-06T00:00:00.000Z",
-    "riceDietName" : "팥밥",
+    "riceDietName" : "오곡밥",
     "swipeSoup" : []
 }
 ```
@@ -41,22 +41,23 @@
     "res_msg": "국을 가져왔습니다.",
     "res_data": {
         "soup": {
-            "_id": "5fc0ac2dcc5cdaede562c8b8",
-            "dietName": "대구 매운탕",
+            "_id": "603f3e13b1f563498e76d054",
+            "idx": 7289,
+            "dietName": "콩나물된장찌개",
             "group": "국",
-            "classification": "어패류찌개.전골",
-            "serving": 600,
-            "kcal": 134,
-            "protein": 27,
-            "calcium": 304.35,
-            "ferrum": 1023.97,
-            "phosphorus": 419.26,
-            "zinc": 789.73,
-            "selenium": 54.22,
-            "vitamin_B1": 0.51,
-            "vitamin_B2": 0.23,
-            "folate": 48.5,
-            "vitamin__C": 12.01
+            "classification": "채소류찌개.전골",
+            "serving": 200,
+            "kcal": 97.33333333,
+            "protein": 5.133333333,
+            "calcium": 39.04666667,
+            "ferrum": 0.886666667,
+            "phosphorus": 122.18,
+            "zinc": 0.726666667,
+            "selenium": 12.75333333,
+            "vitamin_B1": 0,
+            "vitamin_B2": 0.22,
+            "folate": 40.58,
+            "vitamin__C": 21.95333333
         }
     }
 }
