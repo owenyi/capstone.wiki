@@ -15,7 +15,7 @@
 
 ```
 {
-    "users_age" : 22,
+    "users_age" : 25,
     "expectedDate" : "2021-09-06T00:00:00.000Z",
     "swipeRice" : [] 
 }
