@@ -12,7 +12,6 @@ api/users/signup
 |pw2|str|비밀번호 확인||
 |userName|str|이름||
 |age|**int**|나이||
-|weight|**int**|몸무게||
 |expectedDate|str|출산예정일||
 
 
@@ -25,7 +24,6 @@ api/users/signup
     "pw2" : "asdqweqwe",
     "userName" : "최강희",
     "age" : 25,
-    "weight" : 70,
     "expectedDate" : "2021-06-18T00:00:00.000Z"
 }
 ```
