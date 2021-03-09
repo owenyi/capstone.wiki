@@ -44,29 +44,48 @@
 ```
 {
     "res_state": "success",
-    "res_msg": "반찬을 가져왔습니다.",
-    "res_data": {
-        "side": {
-            "_id": "603f3dffb1f563498e76ce8f",
-            "idx": 6808,
-            "dietName": "닭고기대파꼬치구이",
+    "res_msg": "반찬 데이터를 가져왔습니다.",
+    "res_data": [
+        {
+            "_id": "603f3dffb1f563498e76ce01",
+            "idx": 1,
+            "dietName": "꿩불고기",
             "group": "반찬",
             "classification": "육류구이",
             "serving": 50,
-            "kcal": 122.3529412,
-            "protein": 8.911764706,
-            "calcium": 8.017647059,
-            "ferrum": 0.547058824,
-            "phosphorus": 89.84705882,
-            "zinc": 1.002941176,
-            "selenium": 8.523529412,
+            "kcal": 36.88,
+            "protein": 3.35,
+            "calcium": 10.561,
+            "ferrum": 0,
+            "phosphorus": 45.805,
+            "zinc": 0.399,
+            "selenium": 4.755,
             "vitamin_B1": 0,
-            "vitamin_B2": 0.088235294,
-            "folate": 15.84705882,
-            "vitamin__C": 1.141176471
-        }
-    }
-}
+            "vitamin_B2": 0.033,
+            "folate": 6.313,
+            "vitamin__C": 0.299,
+            "priority": 1
+        },
+        {
+            "_id": "603f3dffb1f563498e76ce02",
+            "idx": 2,
+            "dietName": "닭갈비",
+            "group": "반찬",
+            "classification": "육류구이",
+            "serving": 50,
+            "kcal": 74.45125,
+            "protein": 5.7375,
+            "calcium": 12.33,
+            "ferrum": 0,
+            "phosphorus": 63.15625,
+            "zinc": 0.44375,
+            "selenium": 7.195,
+            "vitamin_B1": 0.03,
+            "vitamin_B2": 0.04625,
+            "folate": 13.51625,
+            "vitamin__C": 0.6925,
+            "priority": 1
+        },
 ```
 
 
