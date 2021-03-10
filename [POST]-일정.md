@@ -15,7 +15,7 @@ api/calendars/postCalendars
 
 ```
 {
-    "users_id" : "chlrkdgml11@naver.com",
+    "users_id" : "chlrkdgml1@naver.com",
     "date" : "2020-12-11T00:00:00.000Z",
     "content" : "수빈이 종강"
 }
