@@ -14,8 +14,8 @@ api/diets/patchSelectedDietsRatings
 
 ```
 {
-    "users_idx" : 1,
-    "diets_idx" : 4
+    "users_idx" : 4,
+    "diets_idx" : [1,2,4,5]
 }
 ```
 
