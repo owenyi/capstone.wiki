@@ -15,8 +15,8 @@ api/users/signin
 
 ```
 {
-    "id" : "chlrkdgml11@naver.com",
-    "pw" : "rkdgml11",
+    "id" : "chlrkdgml1106@naver.com",
+    "pw" : "kanghee11",
     "token" : ""
 }
 ```
